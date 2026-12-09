@@ -45,10 +45,12 @@ Both team members contributed to the presentation structure, review and conclusi
 - `sources/` – references.
 
 ## Recording
-**YouTube recording:** To be added after we upload the final presentation video.
+**YouTube recording:** [Watch the presentation](https://youtu.be/6_1-5FgfTO4)
 
-## Editable presentation
-`presentation/A06_Document_Databases_Presentation.pptx`
+## Presentation and documentation
+- **Editable PowerPoint presentation:** [A06_Document_Databases_Presentation new.pptx](A06_Document_Databases_Presentation%20new.pptx)
+- **Narration and GitHub guide:** [A06_Narration_and_GitHub_Guide new.docx](A06_Narration_and_GitHub_Guide%20new.docx)
+- **Documentation folder:** [Browse project documentation](documentation/)
 
 ## References
 See [`sources/references.md`](sources/references.md).
