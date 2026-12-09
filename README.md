@@ -4,23 +4,18 @@
 **University:** Vistula University  
 **Topic:** A06 – Document Databases and SQL vs NoSQL
 
-## Author
-- Student 73814
-
-## Team member
-- Sadin Oomman Babu – Student 68904
+## Team members
+- Thamanna Ziya Poomakoth – Student ID 73814
+- Sadin Oomman Babu – Student ID 68904
 
 ## Project description
-This project presents relational databases and SQL, introduces NoSQL database families, and focuses on document databases. It compares relational and document-oriented approaches using a small online shop as a running example.
+In this presentation, we introduce database fundamentals, explain relational databases and SQL, explore NoSQL database families, and focus on document databases. We compare relational and document-oriented approaches using a small online shop as a running example.
 
-## My individual contribution – Student 73814
-- Presented slides 1–15: introduction, database fundamentals, DBMS, relational model, tables and data types, keys, relationships and normalisation.
-- Explained SQL operations, SELECT queries, JOIN, GROUP BY and ACID transactions.
-- Prepared the illustrative relational schema and SQL query examples.
-- Contributed to the presentation structure, review and conclusion.
+## Contributions
+- **Thamanna Ziya Poomakoth (73814):** Presented slides 1–15, covering the introduction, database fundamentals, DBMS, relational model, tables and data types, keys, relationships, normalisation, SQL operations, SELECT queries, JOIN, GROUP BY and ACID transactions. Prepared the illustrative relational schema and SQL query examples.
+- **Sadin Oomman Babu (68904):** Presented slides 16–31, covering NoSQL concepts, NoSQL database families, document databases, collections, JSON documents, embedding and referencing, document queries, SQL vs NoSQL comparison, scaling and use cases. Prepared the JSON document examples.
 
-## Team member contribution
-Sadin Oomman Babu presented the NoSQL and document database section, prepared the JSON document examples, and explained the SQL vs NoSQL comparison, scaling and use cases.
+Both team members contributed to the presentation structure, review and conclusion.
 
 ## Learning objectives
 1. Explain what a database and DBMS are.
@@ -50,7 +45,7 @@ Sadin Oomman Babu presented the NoSQL and document database section, prepared th
 - `sources/` – references.
 
 ## Recording
-**YouTube recording:** To be added after the team uploads the final presentation video.
+**YouTube recording:** To be added after we upload the final presentation video.
 
 ## Editable presentation
 `presentation/A06_Document_Databases_Presentation.pptx`
