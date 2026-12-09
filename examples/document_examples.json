@@ -1,0 +1,24 @@
+[
+  {
+    "_id": "P1001",
+    "name": "Wireless Mouse",
+    "category": "Accessories",
+    "price": 29.99,
+    "tags": ["wireless", "computer", "office"],
+    "specifications": {
+      "connectivity": "Bluetooth",
+      "color": "Black"
+    }
+  },
+  {
+    "_id": "P1002",
+    "name": "Laptop Stand",
+    "category": "Accessories",
+    "price": 44.50,
+    "tags": ["ergonomic", "desk"],
+    "specifications": {
+      "material": "Aluminium",
+      "adjustable": true
+    }
+  }
+]
